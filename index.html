@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Syed Rizwan Raza - Aspiring Software Engineer, Web Developer and Python Developer">
+  <title>Syed Rizwan Raza | Software Engineer & Web Developer</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;line-height:1.6;background:#0b1020;color:#eaf0ff}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1100px,92%);margin:auto}
+    nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.94);border-bottom:1px solid #26304a;backdrop-filter:blur(10px)}
+    .nav-inner{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+    .logo{font-size:1.25rem;font-weight:800}
+    .logo span{opacity:.7}
+    .links{display:flex;gap:22px;list-style:none}
+    .links a:hover{opacity:.7}
+    .hero{min-height:88vh;display:flex;align-items:center}
+    .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center}
+    .badge{display:inline-block;border:1px solid #34405e;border-radius:30px;padding:8px 14px;margin-bottom:20px;font-size:.9rem}
+    h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;margin-bottom:18px}
+    h1 span{opacity:.7}
+    .hero p{font-size:1.1rem;color:#b8c2da;max-width:680px}
+    .buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-block;padding:12px 18px;border:1px solid #52617f;border-radius:10px;font-weight:700}
+    .btn:hover{transform:translateY(-2px);opacity:.85}
+    .primary{background:#eaf0ff;color:#0b1020;border-color:#eaf0ff}
+    .code-card{border:1px solid #34405e;border-radius:18px;padding:24px;background:#10182d;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+    .code-card pre{white-space:pre-wrap;color:#cbd6ef;font-family:monospace}
+    section{padding:85px 0}
+    .section-title{font-size:2rem;margin-bottom:12px}
+    .section-sub{color:#9faac3;margin-bottom:32px}
+    .about{color:#c2cbe0;max-width:850px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{border:1px solid #2c3753;background:#10182d;border-radius:16px;padding:24px}
+    .card h3{margin-bottom:10px}
+    .card p,.card li{color:#aeb9d2}
+    .card ul{padding-left:18px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+    .tag{border:1px solid #3a4663;border-radius:20px;padding:6px 10px;font-size:.85rem;color:#cbd5ea}
+    .project-card{display:flex;flex-direction:column;min-height:240px}
+    .project-card .buttons{margin-top:auto}
+    .contact-box{text-align:center;border:1px solid #34405e;border-radius:18px;padding:40px;background:#10182d}
+    .contact-box p{color:#b8c2da;margin:8px 0}
+    footer{border-top:1px solid #26304a;padding:28px 0;color:#8f9ab4;text-align:center}
+    @media(max-width:800px){
+      .hero-grid{grid-template-columns:1fr}
+      .code-card{display:none}
+      .grid{grid-template-columns:1fr 1fr}
+      .links{display:none}
+    }
+    @media(max-width:520px){
+      .grid{grid-template-columns:1fr}
+      section{padding:60px 0}
+      .hero{min-height:80vh}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <a class="logo" href="#home">Syed Rizwan Raza<span>.</span></a>
+    <ul class="links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">Aspiring Software Engineer • Web Developer • Python Developer</div>
+        <h1>Syed Rizwan <span>Raza</span></h1>
+        <p>
+          I am an aspiring software engineer and web developer passionate about
+          building modern web applications, learning emerging technologies,
+          and solving problems through code.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="https://github.com/" target="_blank">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="code-card">
+<pre>
+const developer = {
+  name: "Syed Rizwan Raza",
+  role: "Aspiring Software Engineer",
+  skills: [
+    "Python",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Node.js"
+  ],
+  interests: [
+    "Web Development",
+    "Generative AI"
+  ]
+};
+</pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-sub">A little about my journey as a developer.</p>
+      <p class="about">
+        I am Syed Rizwan Raza, an aspiring software engineer and web developer.
+        I have around 2 years of experience as a Kaggle community member and
+        Python coder. I enjoy learning new technologies and building projects
+        with Python and modern web technologies. I have also participated in
+        a 5-day Google Generative AI certification/training program.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <p class="section-sub">Technologies I have learned and used in projects.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Programming</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Frontend</h3>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">React.js</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Backend & AI</h3>
+          <div class="tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Generative AI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <p class="section-sub">Community and coding experience.</p>
+      <div class="card">
+        <h3>Kaggle — Community Member & Python Coder</h3>
+        <p><strong>Experience:</strong> 2 years</p>
+        <br>
+        <ul>
+          <li>Participated in the Kaggle community.</li>
+          <li>Practiced and developed Python programming skills.</li>
+          <li>Explored data science and machine learning concepts.</li>
+          <li>Worked on coding and learning activities.</li>
+          <li>Improved technical problem-solving skills.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">My Projects</h2>
+      <p class="section-sub">Replace these placeholders with your real projects and links.</p>
+      <div class="grid">
+        <article class="card project-card">
+          <h3>Project 01</h3>
+          <p>Add your project name, description and the problem it solves here.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+          <div class="buttons">
+            <a class="btn" href="https://github.com/" target="_blank">GitHub</a>
+            <a class="btn" href="#" onclick="return false;">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <h3>Project 02</h3>
+          <p>Add your second project and explain its main features here.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span></div>
+          <div class="buttons">
+            <a class="btn" href="https://github.com/" target="_blank">GitHub</a>
+            <a class="btn" href="#" onclick="return false;">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <h3>Project 03</h3>
+          <p>Add another project with its technologies and repository link.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">Web</span></div>
+          <div class="buttons">
+            <a class="btn" href="https://github.com/" target="_blank">GitHub</a>
+            <a class="btn" href="#" onclick="return false;">Live Demo</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="container">
+      <h2 class="section-title">Certifications & Learning</h2>
+      <p class="section-sub">Recent learning in Generative AI.</p>
+      <div class="card">
+        <h3>Google Generative AI — 5-Day Program</h3>
+        <p>5-day Generative AI certification/training program.</p>
+        <br>
+        <p><strong>Certificate URL:</strong> [Add certificate link]</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <h2 class="section-title">Let's Connect</h2>
+        <p>Interested in software engineering, web development or collaboration?</p>
+        <p><strong>Email:</strong> <a href="mailto:syedrizwanraza47@gmail.com">syedrizwanraza47@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:03408840244">03408840244</a></p>
+        <div class="buttons" style="justify-content:center">
+          <a class="btn primary" href="mailto:syedrizwanraza47@gmail.com">Send Email</a>
+          <a class="btn" href="https://github.com/" target="_blank">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 Syed Rizwan Raza. All Rights Reserved.
+  </div>
+</footer>
+
+</body>
+</html>
